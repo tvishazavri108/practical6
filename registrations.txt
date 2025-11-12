@@ -1,0 +1,2 @@
+Name: Alice | Email: alice@example.com | Password: 12345
+Name: Bob | Email: bob@example.com | Password: qwerty
